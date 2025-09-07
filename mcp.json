@@ -1,0 +1,15 @@
+// mcp.json - Configuration file for a custom MCP server using OpenAPI specification
+// Add this file to the github copilot settings to enable the custom MCP server
+
+{
+    "servers": {
+        "custom-openapi": {
+            "type": "stdio",
+            "command": "node",
+            "args": ["/custom-mcp/index.js"],  // adjust the path as necessary - add your absolute path 
+            "env": {
+                "API_DOCS_URL": "https://petstore.swagger.io/v2/swagger.json"
+            }
+        }
+    }
+}
